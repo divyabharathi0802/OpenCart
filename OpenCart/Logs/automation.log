@@ -1,0 +1,75 @@
+2025-11-28 11:55:14 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\gnana\eclipse-workspace\javaprogramming\OpenCart\master.xml
+
+2025-11-28 11:55:19 INFO  Acc_Reg_TC:14 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-11-28 11:55:19 INFO  Acc_Reg_TC:24 - Clicked on MyAccount Link.. 
+2025-11-28 11:55:20 INFO  Acc_Reg_TC:29 - Clicked on Register Link.. 
+2025-11-28 11:55:20 INFO  Acc_Reg_TC:34 - Providing customer details...
+2025-11-28 11:55:21 INFO  Acc_Reg_TC:51 - Validating expected message..
+2025-11-28 11:55:21 INFO  Acc_Reg_TC:66 - ***** Finished TC001_AccountRegistrationTest *****
+2025-11-28 11:55:24 INFO  Login_TC:16 - **** Starting TC_002_LoginTest  ****
+2025-11-28 11:55:24 INFO  Login_TC:23 - clicked on myaccount link on the home page..
+2025-11-28 11:55:24 INFO  Login_TC:25 - clicked on login link under myaccount..
+2025-11-28 11:55:24 INFO  Login_TC:29 - Entering valid email and password..
+2025-11-28 11:55:24 INFO  Login_TC:33 - clicked on ligin button..
+2025-11-28 11:55:25 INFO  Login_TC:47 - **** Finished TC_002_LoginTest  ****
+2025-11-28 11:56:10 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\gnana\eclipse-workspace\javaprogramming\OpenCart\master.xml
+
+2025-11-28 11:56:12 INFO  Acc_Reg_TC:14 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-11-28 11:56:12 INFO  Acc_Reg_TC:24 - Clicked on MyAccount Link.. 
+2025-11-28 11:56:12 INFO  Acc_Reg_TC:29 - Clicked on Register Link.. 
+2025-11-28 11:56:12 INFO  Acc_Reg_TC:34 - Providing customer details...
+2025-11-28 11:56:13 INFO  Acc_Reg_TC:51 - Validating expected message..
+2025-11-28 11:56:13 INFO  Acc_Reg_TC:66 - ***** Finished TC001_AccountRegistrationTest *****
+2025-11-28 11:56:15 INFO  Login_TC:16 - **** Starting TC_002_LoginTest  ****
+2025-11-28 11:56:15 INFO  Login_TC:23 - clicked on myaccount link on the home page..
+2025-11-28 11:56:15 INFO  Login_TC:25 - clicked on login link under myaccount..
+2025-11-28 11:56:15 INFO  Login_TC:29 - Entering valid email and password..
+2025-11-28 11:56:15 INFO  Login_TC:33 - clicked on ligin button..
+2025-11-28 11:56:16 INFO  Login_TC:47 - **** Finished TC_002_LoginTest  ****
+2025-11-28 11:57:30 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\gnana\eclipse-workspace\javaprogramming\OpenCart\master.xml
+
+2025-11-28 11:57:33 INFO  Acc_Reg_TC:14 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-11-28 11:57:33 INFO  Acc_Reg_TC:24 - Clicked on MyAccount Link.. 
+2025-11-28 11:57:34 INFO  Acc_Reg_TC:29 - Clicked on Register Link.. 
+2025-11-28 11:57:34 INFO  Acc_Reg_TC:34 - Providing customer details...
+2025-11-28 11:57:35 INFO  Acc_Reg_TC:51 - Validating expected message..
+2025-11-28 11:57:35 INFO  Acc_Reg_TC:66 - ***** Finished TC001_AccountRegistrationTest *****
+2025-11-28 11:57:37 INFO  Login_TC:16 - **** Starting TC_002_LoginTest  ****
+2025-11-28 11:57:37 INFO  Login_TC:23 - clicked on myaccount link on the home page..
+2025-11-28 11:57:37 INFO  Login_TC:25 - clicked on login link under myaccount..
+2025-11-28 11:57:37 INFO  Login_TC:29 - Entering valid email and password..
+2025-11-28 11:57:38 INFO  Login_TC:33 - clicked on ligin button..
+2025-11-28 12:03:09 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\gnana\eclipse-workspace\javaprogramming\OpenCart\master.xml
+
+2025-11-28 12:03:12 INFO  Acc_Reg_TC:14 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-11-28 12:03:12 INFO  Acc_Reg_TC:24 - Clicked on MyAccount Link.. 
+2025-11-28 12:03:13 INFO  Acc_Reg_TC:29 - Clicked on Register Link.. 
+2025-11-28 12:03:13 INFO  Acc_Reg_TC:34 - Providing customer details...
+2025-11-28 12:03:14 INFO  Acc_Reg_TC:51 - Validating expected message..
+2025-11-28 12:03:14 INFO  Acc_Reg_TC:66 - ***** Finished TC001_AccountRegistrationTest *****
+2025-11-28 12:03:17 INFO  Login_TC:16 - **** Starting TC_002_LoginTest  ****
+2025-11-28 12:03:17 INFO  Login_TC:23 - clicked on myaccount link on the home page..
+2025-11-28 12:03:17 INFO  Login_TC:25 - clicked on login link under myaccount..
+2025-11-28 12:03:17 INFO  Login_TC:29 - Entering valid email and password..
+2025-11-28 12:03:18 INFO  Login_TC:33 - clicked on ligin button..
+2025-11-28 12:16:51 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\gnana\eclipse-workspace\javaprogramming\OpenCart\master.xml
+
+2025-11-28 12:17:03 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\gnana\eclipse-workspace\javaprogramming\OpenCart\master.xml
+
+2025-11-28 12:17:07 INFO  Acc_Reg_TC:14 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-11-28 12:17:07 INFO  Acc_Reg_TC:24 - Clicked on MyAccount Link.. 
+2025-11-28 12:17:07 INFO  Acc_Reg_TC:29 - Clicked on Register Link.. 
+2025-11-28 12:17:07 INFO  Acc_Reg_TC:34 - Providing customer details...
+2025-11-28 12:17:08 INFO  Acc_Reg_TC:51 - Validating expected message..
+2025-11-28 12:17:08 INFO  Acc_Reg_TC:66 - ***** Finished TC001_AccountRegistrationTest *****
+2025-11-28 12:17:10 INFO  Login_TC:16 - **** Starting TC_002_LoginTest  ****
+2025-11-28 12:17:10 INFO  Login_TC:23 - clicked on myaccount link on the home page..
+2025-11-28 12:17:11 INFO  Login_TC:25 - clicked on login link under myaccount..
+2025-11-28 12:17:11 INFO  Login_TC:29 - Entering valid email and password..
+2025-11-28 12:17:12 INFO  Login_TC:33 - clicked on ligin button..
